@@ -1,0 +1,23 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="15dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/btn_activate_aimbot"
+        android:text="ATIVAR AIMBOT"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <RadioGroup
+        android:id="@+id/radio_target"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton android:id="@+id/rb_head" android:text="Cabeça" android:checked="true" />
+        <RadioButton android:id="@+id/rb_neck" android:text="Pescoço" />
+        <RadioButton android:id="@+id/rb_chest" android:text="Peito" />
+    </RadioGroup>
+</LinearLayout>
