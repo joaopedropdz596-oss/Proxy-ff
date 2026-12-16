@@ -1,0 +1,32 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="15dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/btn_activate_esp"
+        android:text="ATIVAR ESP"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <RadioGroup
+        android:id="@+id/radio_esp_type"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton android:id="@+id/rb_line" android:text="ESP LINE" android:checked="true" />
+        <RadioButton android:id="@+id/rb_box" android:text="ESP BOX" />
+        <RadioButton android:id="@+id/rb_health" android:text="ESP HEALTH" />
+        <RadioButton android:id="@+id/rb_chams" android:text="ESP CHAMS" />
+        <RadioButton android:id="@+id/rb_skeleton" android:text="ESP SKELETON" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btn_color_picker"
+        android:text="Mudar Cor do ESP"
+        android:layout_marginTop="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
