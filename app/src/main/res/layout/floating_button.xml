@@ -1,0 +1,5 @@
+<ImageView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/iv_sphere"
+    android:layout_width="60dp"
+    android:layout_height="60dp"
+    android:src="@drawable/ic_circle_green" />
