@@ -4,19 +4,22 @@ plugins {
 }
 
 android {
-    namespace 'com.example.overlayutil'
-    compileSdk 35
+    namespace 'com.example.overlayutil' // Mude se seu pacote for diferente
+    compileSdk 34
 
     defaultConfig {
-        applicationId 'com.example.overlayutil'
-        minSdk 23
-        targetSdk 35
+        applicationId "com.example.overlayutil"
+        minSdk 21
+        targetSdk 34
         versionCode 1
-        versionName '1.0'
+        versionName "1.0"
     }
-    
+
     buildTypes {
         release {
+            minifyEnabled false
+        }
+        debug {
             minifyEnabled false
         }
     }
@@ -33,4 +36,5 @@ dependencies {
     implementation 'androidx.core:core-ktx:1.12.0'
     implementation 'androidx.appcompat:appcompat:1.6.1'
     implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
 }
